@@ -37,5 +37,15 @@ Computer Science Engineering graduate (B.E., 2026) with hands-on experience in *
 
 ---
 
-### 📈 GitHub Stats
-![Alina's GitHub stats](https://github-readme-stats.vercel.app/api?username=katwilson252-boop&show_icons=true&theme=default)
+
+### 📫 Connect with me
+[![Email](https://img.shields.io/badge/Email-alinairam320%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alinairam320@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alina%20Iram-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alina-i-57a9b1255)
+
+---
+
+### 📜 Certifications
+- Artificial Intelligence Fundamentals — IBM SkillsBuild (2026)
+- Prompt Engineering for AI — Dubai Future Foundation / Dubai Centre for AI (2026)
+- Python for Everybody & Python Data Structures — University of Michigan (Coursera)
+Let me know once it's live and I'll do a final check.
